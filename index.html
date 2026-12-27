@@ -588,8 +588,8 @@ function submitWish(e){e.preventDefault();const n=document.getElementById("wishN
    BASE_COUNT  = the number shown before anyone has pressed the button
    COUNTER_URL = your Google Apps Script web-app address (leave '' to test without a server) */
 var BASE_COUNT = 100;
-var COUNTER_URL = 'https://script.google.com/macros/s/AKfycbzDsUI_Ei7DtLfbKXNVzay_6VM7oNASKiHQA4bQB6cSpJnXKPUAuPHYKmFGRMSN0k3rpg/exec';
-var RSVP_KEY = 'wedding_attending';
+var COUNTER_URL = 'https://script.google.com/macros/s/AKfycbyhUvVKPvtxschEwUXhnS5qOAYplJW8DmzUZAr30KAbJwf6TEirE309H3gAN4pZ9pFg/exec';
+var RSVP_KEY = 'wedding_attending_v2';
 var rsvpShown = BASE_COUNT;
 function rsvpGet(){try{return localStorage.getItem(RSVP_KEY)==='1'}catch(e){return false}}
 function rsvpSet(){try{localStorage.setItem(RSVP_KEY,'1')}catch(e){}}
